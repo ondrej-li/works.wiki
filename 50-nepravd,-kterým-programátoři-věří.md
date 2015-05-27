@@ -17,7 +17,7 @@
 1. Lidé mají single sign-on pro poskytovatele single sign-on.
 1. Existuje smysluplné rozdělení mezi HTTP zdroji, které se nazývají API a které servírují HTML.
 1. Webová aplikace je rozdílná a smysluplně jiná věc než webová stránka.
-1. CSS může být“[objektové](https://en.wikipedia.org/wiki/OOCSS)” nebo “[funkcionální](http://modernweb.com/2013/08/26/functional-css-fcss/)” spíše než deklarativní jazyk pravidel s průměrně složitým systémem dědičnosti.
+1. CSS může být “[objektové](https://en.wikipedia.org/wiki/OOCSS)” nebo “[funkcionální](http://modernweb.com/2013/08/26/functional-css-fcss/)” spíše než deklarativní jazyk pravidel s průměrně složitým systémem dědičnosti.
 1. Unit testy zachytí všechny problémy, které by jinak zachytily kontroly typů a statické analyzéry.
 1. Psaní unit testů je spíše zábava, než únavná nutnost.
 1. Pokud máme kód 100% pokrytý testy, tak je zcela bez chyb.
